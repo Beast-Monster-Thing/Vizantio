@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-11-29 19:52 | #634 Bullet Time | vital infrastructure development is on hold because of 'nature and stuff' | 196.18 | sometimes adds notability: hatred of cheese, punitive income tax rates, stringent health and safety legislation; sometimes removes notability: barren, inhospitable landscape |
+| 2026-11-29 19:51 | #494 Whipping Up a Controversy | jaywalking is punishable by public flogging | 49.03 | sometimes adds notability: restrictive gun laws; sometimes removes notability: absence of drug laws, punitive income tax rates |
+| 2026-11-29 19:51 | #354 Subversive Shortwaves | the government is suspected of mass disappearing dissidents both at home and abroad | 780.11 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-11-29 19:51 | #654 Not So Cool Aid? | Maxtopian villagers starve by the time @@DEMONYMADJECTIVE@@ officials even file the appropriate paperwork needed to help them | 242.65 | sometimes adds notability: punitive income tax rates |
 | 2026-11-28 19:29 | #1012 Tilting at Wind Turbines | epidemiologists happily announce that the reported incidence of depression is close to zero percent | 208.82 | sometimes adds notability: restrictive gun laws, stringent health and safety legislation; sometimes removes notability: absence of drug laws may add or remove notability: punitive income tax rates, spontaneously combusting cars |
 | 2026-11-28 19:28 | #439 The Law of Exodus | minefields are being deployed along the border to discourage potential emigrants from trying to leave | 386.88 | sometimes adds notability: punitive income tax rates |
 | 2026-11-28 19:28 | #739 In Loco Parentis | there's a literal nanny state for the legions of children taken by social services | 316.65 | sometimes adds notability: devotion to social welfare, punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws, complete absence of social welfare, deadly medical pandemics |
