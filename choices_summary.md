@@ -2,6 +2,11 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-04 20:14 | #21 Police Consider “Big Brother” Anti-Crime System | citizens are barcoded to keep track of their movements | 1332.87 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-04 20:14 | #1853 A Whole New World | SOS from foreign ships mean "shoot on sight" | 318.56 | sometimes adds notability: punitive income tax rates |
+| 2026-12-04 20:14 | #1194 Lost in Translation | families returning from international vacations are unable to get their children back into the country | 659.11 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-04 20:14 | #259 A Taste of Revenge | the nation's new foreign policy of 'very disproportionate retribution' has its neighbors on edge | 412.11 | — |
+| 2026-12-04 20:14 | #8 Nudists Demand Time in Sun | nudity is frowned upon | 183.35 | sometimes adds notability: restrictive gun laws; sometimes removes notability: absence of drug laws |
 | 2026-12-03 14:22 | #647 Songbirds’ Decline Ruffles Feathers | military pilots spend more time scraping feathers off their engines than flying their aircraft | 148.03 | sometimes removes notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates leads to #737 |
 | 2026-12-03 14:22 | #1345 To Each According to Whatever’s Left | they who do not work shall not eat | 180.47 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation; sometimes removes notability: absence of drug laws, barren, inhospitable landscape, hatred of cheese |
 | 2026-12-03 14:22 | #309 Guerrilla Grandparents | fortified nursing homes are wracked with daily skirmishes | 633.25 | sometimes adds policy: No Dissent; sometimes removes policy: Public Protest; sometimes adds notability: punitive income tax rates, restrictive gun laws |
