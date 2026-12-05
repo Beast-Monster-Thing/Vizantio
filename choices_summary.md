@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-05 19:48 | #1441 Don’t Burn Baby Don’t Burn | teen parties are often ruined by wet blanket chaperones | 656.20 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-05 19:48 | #1203 The Fandom Menace | @@DEMONYMADJECTIVE@@ novella fans become unusually flustered when thinking about @@LEADER@@ used to be "@@DEMONYMADJECTIVE@@ housewives become unusually flustered when thinking about @@LEADER@@" | 56.68 | sometimes adds notability: museums and concert halls; sometimes removes notability: punitive income tax rates, restrictive gun laws, suspicion of poets |
+| 2026-12-05 19:48 | #829 Winning at Battleship | a rusted hulk in @@CAPITAL@@ harbour has been voted the worst eyesore in @@REGION@@ | 149.04 | sometimes adds notability: museums and concert halls; sometimes removes notability: suspicion of poets |
+| 2026-12-05 19:48 | #142 Roads Like Roller Coasters, Complain Motorists | roads are often attended by round-the-clock construction crews | 507.93 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese, punitive income tax rates; sometimes removes notability: deadly medical pandemics |
 | 2026-12-04 20:14 | #21 Police Consider “Big Brother” Anti-Crime System | citizens are barcoded to keep track of their movements | 1332.87 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
 | 2026-12-04 20:14 | #1853 A Whole New World | SOS from foreign ships mean "shoot on sight" | 318.56 | sometimes adds notability: punitive income tax rates |
 | 2026-12-04 20:14 | #1194 Lost in Translation | families returning from international vacations are unable to get their children back into the country | 659.11 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
