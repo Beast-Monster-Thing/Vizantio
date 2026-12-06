@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-06 19:48 | #1237 A Polar Bear’s Tale | public shaming has become the favoured form of punishment | 109.73 | sometimes adds notability: punitive income tax rates; sometimes removes notability: absence of drug laws |
+| 2026-12-06 19:48 | #1851 Rally ‘Round the Flag | finders keepers is the law of the land | 241.74 | sometimes adds notability: punitive income tax rates; sometimes removes notability: complete lack of public education |
+| 2026-12-06 19:47 | #1110 Curtains for the Horrorshow | Bambi has been banned | 372.72 | sometimes adds notability: punitive income tax rates, restrictive gun laws, stringent health and safety legislation; sometimes removes notability: absence of drug laws, exploding hoverboards, spontaneously combusting cars |
+| 2026-12-06 19:47 | #637 Little Pizza History | the nation has nearly as many history museums as @@DEMONYMNOUNPLURAL@@ | 328.98 | sometimes adds notability: museums and concert halls, punitive income tax rates, stringent health and safety legislation; sometimes removes notability: complete lack of public education, suspicion of poets |
 | 2026-12-05 19:48 | #1441 Don’t Burn Baby Don’t Burn | teen parties are often ruined by wet blanket chaperones | 656.20 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
 | 2026-12-05 19:48 | #1203 The Fandom Menace | @@DEMONYMADJECTIVE@@ novella fans become unusually flustered when thinking about @@LEADER@@ used to be "@@DEMONYMADJECTIVE@@ housewives become unusually flustered when thinking about @@LEADER@@" | 56.68 | sometimes adds notability: museums and concert halls; sometimes removes notability: punitive income tax rates, restrictive gun laws, suspicion of poets |
 | 2026-12-05 19:48 | #829 Winning at Battleship | a rusted hulk in @@CAPITAL@@ harbour has been voted the worst eyesore in @@REGION@@ | 149.04 | sometimes adds notability: museums and concert halls; sometimes removes notability: suspicion of poets |
