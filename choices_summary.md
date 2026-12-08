@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-08 22:59 | #1212 Lost at Sea | one-man canoes fitted with the latest tracking technology leave no room for one man | 314.92 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation; sometimes removes notability: deadly medical pandemics, exploding hoverboards, spontaneously combusting cars |
+| 2026-12-08 22:59 | #1051 Take to the Skies | the new intercity submarine SSN @@ANIMAL@@ Warrior instills terror in claustrophobic travellers | 11.66 | sometimes adds notability: punitive income tax rates |
+| 2026-12-08 22:59 | #74 Vizantio’s Racers Growing Fast and Furious | police spend their Saturday nights breaking up illegal street races | 355.79 | sometimes adds notability: punitive income tax rates; sometimes removes notability: barren, inhospitable landscape, deadly medical pandemics |
+| 2026-12-08 22:58 | #631 The Violet Mile | the government is denying reports that criminals injected with experimental drugs have turned into monstrous supervillains | 410.00 | sometimes adds notability: restrictive gun laws leads to #806; sometimes removes notability: absence of drug laws, punitive income tax rates |
 | 2026-12-08 01:09 | #642 This Way’s Kinder | squeaky high prepubescent voices recite the patriotic poem "Hail to The Leader!" before each meal | 877.32 | adds policy: Pledge of Allegiance; removes policy: Gun Control; sometimes adds notability: museums and concert halls, punitive income tax rates; sometimes removes notability: complete lack of public education, deadly medical pandemics, restrictive gun laws, suspicion of poets |
 | 2026-12-08 01:09 | #847 All the Lonely People | disposable antiseptic wipes are considered a social necessity | 379.11 | — |
 | 2026-12-08 01:08 | #999 Just Plane Ridiculous | scientists earn more grant money for reproducing old experiments than trying anything new | 287.84 | sometimes adds notability: punitive income tax rates; sometimes removes notability: complete lack of public education |
