@@ -2,6 +2,11 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-08 01:09 | #642 This Way’s Kinder | squeaky high prepubescent voices recite the patriotic poem "Hail to The Leader!" before each meal | 877.32 | adds policy: Pledge of Allegiance; removes policy: Gun Control; sometimes adds notability: museums and concert halls, punitive income tax rates; sometimes removes notability: complete lack of public education, deadly medical pandemics, restrictive gun laws, suspicion of poets |
+| 2026-12-08 01:09 | #847 All the Lonely People | disposable antiseptic wipes are considered a social necessity | 379.11 | — |
+| 2026-12-08 01:08 | #999 Just Plane Ridiculous | scientists earn more grant money for reproducing old experiments than trying anything new | 287.84 | sometimes adds notability: punitive income tax rates; sometimes removes notability: complete lack of public education |
+| 2026-12-08 01:08 | #1034 Counting Coups | power to the people comes from the barrel of a gun | 324.67 | sometimes adds notability: punitive income tax rates |
+| 2026-12-08 01:08 | #857 Are You There God Particle? It’s Me, Leader | mathematicians are gathering an infinite number of @@ANIMALPLURAL@@ and typewriters to see if they can recreate the works of Max Barry | 566.78 | sometimes adds notability: punitive income tax rates; sometimes removes notability: complete lack of public education, restrictive gun laws |
 | 2026-12-06 19:48 | #1237 A Polar Bear’s Tale | public shaming has become the favoured form of punishment | 109.73 | sometimes adds notability: punitive income tax rates; sometimes removes notability: absence of drug laws |
 | 2026-12-06 19:48 | #1851 Rally ‘Round the Flag | finders keepers is the law of the land | 241.74 | sometimes adds notability: punitive income tax rates; sometimes removes notability: complete lack of public education |
 | 2026-12-06 19:47 | #1110 Curtains for the Horrorshow | Bambi has been banned | 372.72 | sometimes adds notability: punitive income tax rates, restrictive gun laws, stringent health and safety legislation; sometimes removes notability: absence of drug laws, exploding hoverboards, spontaneously combusting cars |
