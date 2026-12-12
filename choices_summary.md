@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-12 04:59 | #450 Colonial Testimonial | colonial citizens are forced to sing the praise of the "Great @@DEMONYMADJECTIVE@@ Liberator" | 461.67 | sometimes removes notability: complete lack of public education may add or remove notability: punitive income tax rates |
+| 2026-12-12 04:59 | #56 “Give Us Money!” Quoth the Poet | people reciting Shakespeare have become a common sight | 564.83 | sometimes adds notability: museums and concert halls may add or remove notability: punitive income tax rates; sometimes removes notability: complete lack of public education, suspicion of poets |
+| 2026-12-12 04:59 | #1175 Can I Borrow a Word? | colonial subjects have @@DEMONYMADJECTIVE@@ culture shoved down their throats | 714.86 | adds policy: Colonies; adds notability: pith helmet sales; sometimes adds notability: punitive income tax rates, restrictive gun laws |
+| 2026-12-12 04:59 | #409 Water Palaver | political loyalty is enforced by way of chemical addiction | 552.48 | sometimes adds notability: punitive income tax rates, restrictive gun laws |
 | 2026-12-11 05:11 | #1286 Burning Over a New Leaf | it's a marvellous night for a moon dance as the sparks on your home start to rise | 78.42 | sometimes adds notability: barren, inhospitable landscape, deadly medical pandemics, museums and concert halls may add or remove notability: punitive income tax rates, spontaneously combusting cars; sometimes removes notability: suspicion of poets |
 | 2026-12-11 05:10 | #119 Watershed Down? | Rupert Bear is considered to be the most risqué TV programme in @@NAME@@ | 163.85 | sometimes adds notability: punitive income tax rates, restrictive gun laws, stringent health and safety legislation; sometimes removes notability: absence of drug laws, exploding hoverboards, spontaneously combusting cars |
 | 2026-12-11 05:10 | #1714 Taking a Stand | public transit is widely considered to be perpetrating the patriarchy | 124.12 | — |
