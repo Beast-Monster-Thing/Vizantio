@@ -2,6 +2,9 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-13 03:48 | #707 The Eye of the Tiger | the nation's athletes must all cross the finish line together while holding hands | 60.61 | removes policy: No Sports; sometimes removes notability: deadly medical pandemics |
+| 2026-12-13 03:48 | #50 Whips, Chains, and Leather, Oh My! | midnight raids drag couples from their homes in the name of decency | 618.14 | sometimes adds policy: Prudism; sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-13 03:48 | #1425 Leader’s New Clothes | @@DEMONYMNOUNPLURAL@@ believe manners maketh the leader | 267.10 | sometimes adds notability: museums and concert halls, punitive income tax rates; sometimes removes notability: suspicion of poets |
 | 2026-12-12 04:59 | #450 Colonial Testimonial | colonial citizens are forced to sing the praise of the "Great @@DEMONYMADJECTIVE@@ Liberator" | 461.67 | sometimes removes notability: complete lack of public education may add or remove notability: punitive income tax rates |
 | 2026-12-12 04:59 | #56 “Give Us Money!” Quoth the Poet | people reciting Shakespeare have become a common sight | 564.83 | sometimes adds notability: museums and concert halls may add or remove notability: punitive income tax rates; sometimes removes notability: complete lack of public education, suspicion of poets |
 | 2026-12-12 04:59 | #1175 Can I Borrow a Word? | colonial subjects have @@DEMONYMADJECTIVE@@ culture shoved down their throats | 714.86 | adds policy: Colonies; adds notability: pith helmet sales; sometimes adds notability: punitive income tax rates, restrictive gun laws |
