@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-14 03:06 | #1208 Just Snoring With Excitement | high school bands practice by moonlight | 305.88 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation; sometimes removes notability: deadly medical pandemics, exploding hoverboards, spontaneously combusting cars |
+| 2026-12-14 03:06 | #1489 No Tern Left Unstoned | children play a simplified version of hopscotch | 550.95 | — |
+| 2026-12-14 03:06 | #377 It’s a Bird! It’s a Plane! No, It’s... Oh, It Was a Plane | the nation has always been at war with Bigtopia | 404.71 | sometimes adds notability: punitive income tax rates |
+| 2026-12-14 03:06 | #909 On the Fence | bilingual @@DEMONYMNOUNPLURAL@@ are viewed with suspicion | 67.44 | sometimes adds notability: restrictive gun laws, suspicion of poets; sometimes removes notability: museums and concert halls |
 | 2026-12-13 03:48 | #707 The Eye of the Tiger | the nation's athletes must all cross the finish line together while holding hands | 60.61 | removes policy: No Sports; sometimes removes notability: deadly medical pandemics |
 | 2026-12-13 03:48 | #50 Whips, Chains, and Leather, Oh My! | midnight raids drag couples from their homes in the name of decency | 618.14 | sometimes adds policy: Prudism; sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
 | 2026-12-13 03:48 | #1425 Leader’s New Clothes | @@DEMONYMNOUNPLURAL@@ believe manners maketh the leader | 267.10 | sometimes adds notability: museums and concert halls, punitive income tax rates; sometimes removes notability: suspicion of poets |
