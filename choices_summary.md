@@ -2,6 +2,11 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-15 09:23 | #1099 New Satellite Blues | 5/6. the government's new priority is citizens' access to cat videos | 420.56 | sometimes adds notability: devotion to social welfare, museums and concert halls, punitive income tax rates; sometimes removes notability: suspicion of poets |
+| 2026-12-15 09:23 | #441 You’ve Got a Friend in Bee | EpiPen sales have skyrocketed | 194.63 | sometimes removes notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates, restrictive gun laws |
+| 2026-12-15 09:22 | #102 For Whom the Road Tolls | new urban roads are threatening city parks | 275.17 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates; sometimes removes notability: restrictive gun laws |
+| 2026-12-15 09:22 | #222 Terrorists Strike City Centre | customs turn away those considered to have an unfavourable ethnicity | 887.84 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-15 09:22 | #1100 Raiders of the Lost Archive | the government's giant servers are often used as a tourist trap | 242.15 | sometimes adds notability: museums and concert halls; sometimes removes notability: punitive income tax rates, suspicion of poets |
 | 2026-12-14 03:06 | #1208 Just Snoring With Excitement | high school bands practice by moonlight | 305.88 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation; sometimes removes notability: deadly medical pandemics, exploding hoverboards, spontaneously combusting cars |
 | 2026-12-14 03:06 | #1489 No Tern Left Unstoned | children play a simplified version of hopscotch | 550.95 | — |
 | 2026-12-14 03:06 | #377 It’s a Bird! It’s a Plane! No, It’s... Oh, It Was a Plane | the nation has always been at war with Bigtopia | 404.71 | sometimes adds notability: punitive income tax rates |
