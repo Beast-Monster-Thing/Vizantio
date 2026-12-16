@@ -2,6 +2,8 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-16 20:43 | #498 Computer Says No | the government's economic policy can be summed up as "Abort, Retry, Fail?" | 138.90 | sometimes adds notability: punitive income tax rates |
+| 2026-12-16 20:42 | #462 Don’t Let the Sun Go Down on Me | the installation of street lights across remote goat tracks has left citizens bemused | 63.78 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese, punitive income tax rates |
 | 2026-12-16 05:31 | #801 Animation Provocation | the realistic depiction of tentacles is on the core syllabus of most art schools | 278.05 | sometimes adds notability: absence of drug laws, museums and concert halls may add or remove notability: punitive income tax rates; sometimes removes notability: restrictive gun laws, suspicion of poets |
 | 2026-12-16 05:30 | #456 Heads Will Roll | motorcycle riders are required to wear so much gear they've been nicknamed "Stay Pufts" | 322.16 | sometimes adds policy: Prudism; sometimes adds notability: restrictive gun laws; sometimes removes notability: absence of drug laws, deadly medical pandemics may add or remove notability: punitive income tax rates |
 | 2026-12-16 05:30 | #624 A Role to Play | taking hostages is a great way to influence government policy | 223.11 | sometimes adds notability: restrictive gun laws; sometimes removes notability: absence of drug laws, complete lack of public education, punitive income tax rates |
