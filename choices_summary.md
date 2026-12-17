@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-17 17:34 | #1432 Oh Dear | if you go into the woods today you're sure of a big surprise | 166.41 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese, punitive income tax rates |
+| 2026-12-17 17:34 | #1436 Meat Meet | government officials who do an offal job get smoked | 11.30 | — |
+| 2026-12-17 17:34 | #141 Police Too Pushy? | citizens are regularly arrested in queues for 'loitering' | 658.57 | sometimes adds policy: No Dissent; sometimes removes policy: Public Protest; sometimes adds notability: punitive income tax rates, restrictive gun laws |
+| 2026-12-17 17:34 | #363 The Apotheosis of Leader? | failure to pay the thrice-daily homage to the divine @@LEADER@@ is punishable by death | 1235.80 | adds policy: Theocracy, Capital Punishment; adds notability: frequent executions; sometimes adds notability: punitive income tax rates, restrictive gun laws leads to #1124; sometimes removes notability: irreverence towards religion |
 | 2026-12-16 20:43 | #498 Computer Says No | the government's economic policy can be summed up as "Abort, Retry, Fail?" | 138.90 | sometimes adds notability: punitive income tax rates |
 | 2026-12-16 20:42 | #462 Don’t Let the Sun Go Down on Me | the installation of street lights across remote goat tracks has left citizens bemused | 63.78 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese, punitive income tax rates |
 | 2026-12-16 05:31 | #801 Animation Provocation | the realistic depiction of tentacles is on the core syllabus of most art schools | 278.05 | sometimes adds notability: absence of drug laws, museums and concert halls may add or remove notability: punitive income tax rates; sometimes removes notability: restrictive gun laws, suspicion of poets |
