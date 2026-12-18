@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-18 17:18 | #1124 Signing Off, Your God | it is written that heretics die and @@LEADER@@ laughs | 516.28 | removes policy: Public Protest; adds notability: frequent executions; sometimes adds policy: No Dissent; sometimes adds notability: restrictive gun laws; sometimes removes notability: irreverence towards religion |
+| 2026-12-18 17:18 | #213 Bus Drivers Say No to Double-Decked Deathtraps | buses are widely regarded as the safest way to travel | 35.29 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation; sometimes removes notability: spontaneously combusting cars |
+| 2026-12-18 17:18 | #538 Leader, Let Your People Go! | public incontinence is a growing problem amongst the nation's women | 44.46 | sometimes adds notability: exploding hoverboards, spontaneously combusting cars; sometimes removes notability: punitive income tax rates, stringent health and safety legislation |
+| 2026-12-18 17:17 | #1752 Taken for Granted | senior professors are allowed to skip the wait at soup kitchens | -428.88 | sometimes adds notability: punitive income tax rates, suspicion of poets; sometimes removes notability: museums and concert halls |
 | 2026-12-17 17:34 | #1432 Oh Dear | if you go into the woods today you're sure of a big surprise | 166.41 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese, punitive income tax rates |
 | 2026-12-17 17:34 | #1436 Meat Meet | government officials who do an offal job get smoked | 11.30 | — |
 | 2026-12-17 17:34 | #141 Police Too Pushy? | citizens are regularly arrested in queues for 'loitering' | 658.57 | sometimes adds policy: No Dissent; sometimes removes policy: Public Protest; sometimes adds notability: punitive income tax rates, restrictive gun laws |
