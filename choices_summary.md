@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-21 20:44 | #254 Freedom Comes at a Price | it is illegal to liberate slaves | 334.73 | sometimes adds policy: No Dissent; sometimes removes policy: Public Protest; sometimes adds notability: punitive income tax rates |
+| 2026-12-21 20:43 | #974 Siren Song | the banshee wail foretells skies of death | 347.88 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates; sometimes removes notability: deadly medical pandemics |
+| 2026-12-21 20:43 | #1450 Driving Leader | @@LEADER@@'s Dreadnought-class tankbuster limousine is said to have more ammunition than the entire Brancalandian Army | 163.37 | — |
+| 2026-12-21 20:43 | #983 Doctors’ Orders | pregnant hitchhikers with signs requesting rides to "competent care" are a common sight on @@DEMONYMADJECTIVE@@ roads | 48.34 | removes policy: Theocracy, Atheism may add or remove notability: absence of drug laws; sometimes adds notability: deadly medical pandemics; sometimes removes notability: irreverence towards religion, punitive income tax rates may add or remove notability: restrictive gun laws |
 | 2026-12-20 16:44 | #628 Only Leader Can Prevent Forest Fires | disaster relief budgets are growing like wildfire | 180.46 | sometimes adds notability: barren, inhospitable landscape, devotion to social welfare, hatred of cheese, punitive income tax rates; sometimes removes notability: complete absence of social welfare |
 | 2026-12-20 16:43 | #1805 Avant-Guard | kids leave museums believing that some humans have six fingers | 471.24 | sometimes adds notability: museums and concert halls; sometimes removes notability: suspicion of poets |
 | 2026-12-20 16:43 | #1477 Some People Never Listen | the deaf are perplexed when the weather report tells them that the wind will be "bringing some rain along the Nazi ghosts" | 55.41 | sometimes removes notability: punitive income tax rates |
