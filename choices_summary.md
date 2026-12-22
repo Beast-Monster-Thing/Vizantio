@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-22 18:40 | #1339 AI Citizens Driving Change? | mandatory updates on software drivers often bring life to a halt | 207.35 | sometimes adds notability: restrictive gun laws; sometimes removes notability: deadly medical pandemics, punitive income tax rates |
+| 2026-12-22 18:40 | #25 Cloning Research Promises New Breakthrough | scientists regularly clone human beings for research purposes | 415.47 | sometimes adds notability: irreverence towards religion, punitive income tax rates; sometimes removes notability: deadly medical pandemics |
+| 2026-12-22 18:40 | #36 International Community Comes Doorknocking | the nation has an international reputation for compassion | 421.54 | sometimes adds notability: punitive income tax rates |
+| 2026-12-22 18:40 | #826 Licensing Driving Vizantioans Crazy | it takes months to get the proper permits for a child's first tricycle | 164.84 | sometimes adds notability: punitive income tax rates, restrictive gun laws, stringent health and safety legislation; sometimes removes notability: absence of drug laws, barren, inhospitable landscape, spontaneously combusting cars |
 | 2026-12-21 20:44 | #254 Freedom Comes at a Price | it is illegal to liberate slaves | 334.73 | sometimes adds policy: No Dissent; sometimes removes policy: Public Protest; sometimes adds notability: punitive income tax rates |
 | 2026-12-21 20:43 | #974 Siren Song | the banshee wail foretells skies of death | 347.88 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates; sometimes removes notability: deadly medical pandemics |
 | 2026-12-21 20:43 | #1450 Driving Leader | @@LEADER@@'s Dreadnought-class tankbuster limousine is said to have more ammunition than the entire Brancalandian Army | 163.37 | — |
