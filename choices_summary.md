@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-25 18:15 | #689 A Sticky Situation | 2/3. the population's jaw muscles put sharks to shame | 120.34 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates, spontaneously combusting cars |
+| 2026-12-25 18:15 | #1702 Congratulations, You Have Crabs! | the government is proudly free of crabs | 219.73 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation |
+| 2026-12-25 18:14 | #420 Caught Green Handed | many politicians are serving jail time for minor drug offenses | 411.77 | removes notability: absence of drug laws; sometimes adds policy: No Drugs; sometimes adds notability: punitive income tax rates, restrictive gun laws |
+| 2026-12-25 18:14 | #663 A “Friend” in Need | military strategists are questioning the wisdom of subsidizing the economies of sworn enemies | 390.07 | sometimes adds notability: punitive income tax rates |
 | 2026-12-24 18:13 | #732 A Peeping Problem | @@DEMONYMNOUNPLURAL@@ are regularly fired for looking at MyFace during their lunch breaks | 67.03 | sometimes adds notability: restrictive gun laws, spontaneously combusting cars; sometimes removes notability: absence of drug laws, punitive income tax rates, stringent health and safety legislation |
 | 2026-12-24 18:13 | #444 Virtually Assured Destruction | entire provinces are populated solely by nuclear missile technicians and military police | 439.74 | sometimes adds notability: punitive income tax rates, restrictive gun laws |
 | 2026-12-24 18:13 | #1607 My Chemical Romance | reams of paperwork signed in triplicate have taken the magic out of magic | 249.97 | removes policy: Atheism; sometimes adds policy: Theocracy, Human Sacrifice; sometimes adds notability: punitive income tax rates, restrictive gun laws, ritual sacrifices, stringent health and safety legislation; sometimes removes notability: deadly medical pandemics, exploding hoverboards, spontaneously combusting cars |
