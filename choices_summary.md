@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-26 17:15 | #14 Military Demands Increased Spending | military spending is on the increase | 1282.34 | sometimes adds notability: absence of drug laws may add or remove notability: punitive income tax rates; sometimes removes notability: restrictive gun laws |
+| 2026-12-26 17:15 | #852 Brown Breeches Thanks to Speeches | 2/3. lip-readers are often left perplexed by political rallies | 148.12 | sometimes removes notability: punitive income tax rates |
+| 2026-12-26 17:15 | #1415 The Melting Point | after every storm there's an expensive government-funded rainbow | 245.03 | sometimes adds notability: devotion to social welfare, punitive income tax rates; sometimes removes notability: complete absence of social welfare, restrictive gun laws |
+| 2026-12-26 17:14 | #20 Gunman Kills Three | a valid legal defense is 'dead men tell no tales' | 466.20 | removes notability: restrictive gun laws; sometimes adds notability: absence of drug laws; sometimes removes notability: punitive income tax rates |
 | 2026-12-25 18:15 | #689 A Sticky Situation | 2/3. the population's jaw muscles put sharks to shame | 120.34 | sometimes adds notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates, spontaneously combusting cars |
 | 2026-12-25 18:15 | #1702 Congratulations, You Have Crabs! | the government is proudly free of crabs | 219.73 | sometimes adds notability: punitive income tax rates, stringent health and safety legislation |
 | 2026-12-25 18:14 | #420 Caught Green Handed | many politicians are serving jail time for minor drug offenses | 411.77 | removes notability: absence of drug laws; sometimes adds policy: No Drugs; sometimes adds notability: punitive income tax rates, restrictive gun laws |
