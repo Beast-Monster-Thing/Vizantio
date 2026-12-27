@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-27 17:44 | #150 Bug ‘Em All, Say Police | phone taps are frequently carried out by the police | 624.27 | sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-27 17:44 | #547 Fantastic Beasts and How Vizantio Harmed Them | the endangered saltwater humpback @@ANIMAL@@ is only seen in captivity programs | 26.88 | removes notability: exploding hoverboards, spontaneously combusting cars; sometimes removes notability: barren, inhospitable landscape, hatred of cheese may add or remove notability: punitive income tax rates |
+| 2026-12-27 17:44 | #1850 Explosive Conflict | prospective government interns are asked to file serial numbers off weapons during interviews | 650.11 | — |
+| 2026-12-27 17:43 | #386 Droning On and On | warfare increasingly resembles a video game | 462.45 | sometimes adds notability: restrictive gun laws |
 | 2026-12-26 17:15 | #14 Military Demands Increased Spending | military spending is on the increase | 1282.34 | sometimes adds notability: absence of drug laws may add or remove notability: punitive income tax rates; sometimes removes notability: restrictive gun laws |
 | 2026-12-26 17:15 | #852 Brown Breeches Thanks to Speeches | 2/3. lip-readers are often left perplexed by political rallies | 148.12 | sometimes removes notability: punitive income tax rates |
 | 2026-12-26 17:15 | #1415 The Melting Point | after every storm there's an expensive government-funded rainbow | 245.03 | sometimes adds notability: devotion to social welfare, punitive income tax rates; sometimes removes notability: complete absence of social welfare, restrictive gun laws |
