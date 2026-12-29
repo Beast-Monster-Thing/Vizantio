@@ -2,6 +2,9 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-29 19:33 | #536 Any Witch Way Spells Disaster | bands of adventurers rove the countryside searching for monsters | 560.72 | adds policy: Capital Punishment; adds notability: frequent executions; sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
+| 2026-12-29 19:33 | #1773 To the Letter | a glyph of @@LEADER@@ is worth a thousand letters | 256.76 | sometimes adds notability: museums and concert halls; sometimes removes notability: suspicion of poets |
+| 2026-12-29 19:32 | #1541 Confusion of the Highest Order | it is still not known if the commander in chief outranks the supreme commander | 14.48 | sometimes adds notability: punitive income tax rates |
 | 2026-12-28 21:56 | #756 The Issue With Issues | only clowns with PhDs from clown college can advise @@LEADER@@ on @@NAME@@'s coulrophobia epidemic | 168.83 | sometimes adds notability: punitive income tax rates; sometimes removes notability: complete lack of public education |
 | 2026-12-28 21:55 | #26 Compulsory Organ Harvesting Proposed | organ donation is compulsory | 664.35 | sometimes adds policy: Compulsory Organ Harvesting; sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws, deadly medical pandemics |
 | 2026-12-28 21:55 | #162 Animal Experimentation Laws Under Scrutiny | several citizens have complained about scientists abducting their pets for experimentation | 181.00 | sometimes adds notability: spontaneously combusting cars; sometimes removes notability: complete lack of public education may add or remove notability: punitive income tax rates, stringent health and safety legislation |
