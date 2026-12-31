@@ -2,6 +2,9 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2026-12-31 19:26 | #1726 Itsy Bitsy Teenie Weenie Protests About the Maxkini | the swagger of covering up is unparalleled | 222.89 | — |
+| 2026-12-31 19:26 | #1691 The Fault in Our Skyline | homes without staircases are considered a step up in luxury | 160.14 | sometimes adds notability: exploding hoverboards, spontaneously combusting cars; sometimes removes notability: stringent health and safety legislation |
+| 2026-12-31 19:26 | #154 Ban the ‘Boards, Say Pedestrians | skateparks can be found in every city | 397.09 | sometimes adds notability: devotion to social welfare, museums and concert halls, punitive income tax rates may add or remove notability: restrictive gun laws; sometimes removes notability: absence of drug laws, complete absence of social welfare, suspicion of poets |
 | 2026-12-30 23:20 | #831 Give Us a Break, Leader | creating cardboard imitations of missiles is a new top-secret military project | 619.54 | sometimes adds policy: No Dissent may add or remove policy: Public Protest; sometimes adds notability: punitive income tax rates, restrictive gun laws; sometimes removes notability: absence of drug laws |
 | 2026-12-30 23:20 | #608 Thrown Into Sharp Relief | doctors prescribe medicines but they rarely dispense hope or compassion | 415.60 | sometimes adds notability: punitive income tax rates, restrictive gun laws, stringent health and safety legislation; sometimes removes notability: absence of drug laws, deadly medical pandemics, exploding hoverboards, spontaneously combusting cars |
 | 2026-12-30 23:19 | #1186 The Magic’s Gone | government agents are triangulating the position of the rainbow's end for the purposes of gold acquisition | 22.85 | sometimes adds notability: punitive income tax rates |
