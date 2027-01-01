@@ -2,6 +2,10 @@
 
 | Date (UTC) | Issue | Option | Score | Effects |
 |------------|-------|--------|-------|---------|
+| 2027-01-01 19:23 | #1741 A Little More Than Sunburn | requests for government aid can be forwarded to the beach | 71.18 | sometimes removes notability: punitive income tax rates |
+| 2027-01-01 19:22 | #1796 The Grandmaster in the Machine | chess players with pacemakers and cochlear implants are treated with suspicion | 203.85 | — |
+| 2027-01-01 19:22 | #211 Unconventional Weapons Under Fire | the commercialisation of highly deadly weapons has instilled @@NAME@@ with a very polite populace | 1295.33 | removes notability: restrictive gun laws; sometimes adds notability: absence of drug laws may add or remove notability: punitive income tax rates |
+| 2027-01-01 19:22 | #1525 Leader: The Musical! | songs of praise to @@LEADER@@ are filled with coded messages from the resistance | 27.98 | sometimes adds notability: punitive income tax rates, restrictive gun laws, suspicion of poets; sometimes removes notability: museums and concert halls |
 | 2026-12-31 19:26 | #1726 Itsy Bitsy Teenie Weenie Protests About the Maxkini | the swagger of covering up is unparalleled | 222.89 | — |
 | 2026-12-31 19:26 | #1691 The Fault in Our Skyline | homes without staircases are considered a step up in luxury | 160.14 | sometimes adds notability: exploding hoverboards, spontaneously combusting cars; sometimes removes notability: stringent health and safety legislation |
 | 2026-12-31 19:26 | #154 Ban the ‘Boards, Say Pedestrians | skateparks can be found in every city | 397.09 | sometimes adds notability: devotion to social welfare, museums and concert halls, punitive income tax rates may add or remove notability: restrictive gun laws; sometimes removes notability: absence of drug laws, complete absence of social welfare, suspicion of poets |
